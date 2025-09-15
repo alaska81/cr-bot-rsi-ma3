@@ -1,0 +1,11 @@
+###
+GET http://localhost:15111/v1/rsi/buy HTTP/1.1
+
+###
+GET http://localhost:15111/v1/rsi/sell HTTP/1.1
+
+###
+GET http://localhost:15111/v1/ma3/buy HTTP/1.1
+
+###
+GET http://localhost:15111/v1/ma3/sell HTTP/1.1
